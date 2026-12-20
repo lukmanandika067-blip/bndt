@@ -36,4 +36,27 @@ const produk=[
 ["IMG-20261220-WA0019.jpg","Kaos BNDT Hitam",149999],
 ["IMG-20261220-WA0020.jpg","Kaos BNDT Putih",149999],
 ["IMG-20261220-WA0021.jpg","Hoodie BNDT",249999],
-["IMG-20261220
+["IMG-20261220-WA0022.jpg","Kaos BNDT Premium",159999],
+["IMG-20261220-WA0023.jpg","Kaos BNDT Premium",159999],
+["IMG-20261220-WA0024.jpg","Kaos BNDT Premium",159999],
+["IMG-20261220-WA0025.jpg","Kaos BNDT Premium",159999],
+["IMG-20261220-WA0026.jpg","Kaos BNDT Premium",159999],
+["IMG-20261220-WA0027.jpg","Kaos BNDT Premium",159999],
+["IMG-20261220-WA0028.jpg","Kaos BNDT Premium",159999],
+["IMG-20261220-WA0029.jpg","Kaos BNDT Premium",159999],
+["IMG-20261220-WA0030.jpg","Kaos BNDT Premium",159999],
+["IMG-20261220-WA0031.jpg","Kaos BNDT Premium",159999],
+["IMG-20261220-WA0032.jpg","Kaos BNDT Premium",159999]
+];
+function tampil(){
+let q=document.getElementById("cari").value.toLowerCase();
+document.getElementById("shop").innerHTML=produk.filter(p=>p[1].toLowerCase().includes(q)).map(p=>`
+<div class="card"><img src="${p[0].replace(".jpg",".webp")}"><div><h3>${p[1]}</h3>
+<p class="harga">Rp${p[2].toLocaleString("id-ID")}</p>
+<a href="https://wa.me/${WA}?text=Halo, saya mau order ${encodeURIComponent(p[1])}">Order via WA</a>
+</div></div>`).join("");
+}
+tampil();
+</script>
+</body>
+</html>
